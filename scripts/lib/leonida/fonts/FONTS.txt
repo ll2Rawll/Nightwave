@@ -1,0 +1,26 @@
+Fonts used by No Limits. All of them are under the SIL Open Font License, Version 1.1 (OFL.txt in this folder).
+The files in lib/leonida/glyphs are their outlines, converted for this menu.
+
+BarlowCondensed-Bold.ttf
+  Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+Barlow-SemiBold.ttf
+  Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+Montserrat-Bold.ttf
+  Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+
+Oswald-Bold.ttf
+  Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+
+Bangers-Regular.ttf
+  Copyright 2010 The Bangers Project Authors (contact@sansoxygen.com)
+
+"Rounded" in the menu: made from FredokaOne-Regular.ttf
+  Copyright (c) 2011 Milena B Brandao (milenabbrandao@gmail.com), with Reserved Font Name "Fredoka"
+
+"Comic" in the menu: made from ComicNeue-Angular-Bold.ttf
+  Comic Neue, by Craig Rozynski
+
+"Pixel arcade" in the menu: made from PressStart2P-Regular.ttf
+  Copyright (c) 2012, Cody "CodeMan38" Boisclair (cody@zone38.net), with Reserved Font Name "Press Start 2P"
