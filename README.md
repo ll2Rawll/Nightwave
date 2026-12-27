@@ -1,10 +1,12 @@
 # Nightwave · 8.2.1 PC
 
-A free, controller-friendly redesign of [No Limits 8.2.1](https://github.com/tlgbeatbox-ship-it/No-Limits-V8.2.1). Find all 18 sections in a three-page directory, pin the ones you use, and switch back to the last six you visited. The skyline, water, lettering and tile illustrations are drawn live in Luau.
+A free PC mod menu with keyboard and controller support. Find all 18 sections in a three-page directory, pin the ones you use, and switch back to the last six you visited. The skyline, water, lettering and tile illustrations are drawn live in Luau.
 
-[**Download the scripts**](https://github.com/ll2Rawll/Nightwave/raw/main/Nightwave-8.2.1-PC.zip) · [Watch the 15-second demo](https://github.com/ll2Rawll/Nightwave/raw/main/previews/Nightwave.mp4) · [Audit and test results](https://github.com/ll2Rawll/Nightwave/blob/main/AUDIT.md)
+[**Download the scripts**](https://github.com/ll2Rawll/Nightwave/raw/main/Nightwave-8.2.1-PC.zip) · [Watch the 30-second trailer](https://ll2rawll.github.io/Nightwave/#trailer) · [Audit and test results](https://github.com/ll2Rawll/Nightwave/blob/main/AUDIT.md)
 
 ![Nightwave directory in Miami dusk](https://raw.githubusercontent.com/ll2Rawll/Nightwave/main/previews/home.png)
+
+[Visit Nightwave](https://ll2rawll.github.io/Nightwave/) · [Download trailer MP4](https://github.com/ll2Rawll/Nightwave/raw/main/docs/media/nightwave.mp4)
 
 ## Install or update
 
@@ -49,7 +51,7 @@ Previews replay the menu's HUD drawing calls offline with Barlow SemiBold. The g
 
 The editable menu lives in `scripts/`. Open `scripts/lib/leonida/` for `dashboard.luau` (navigation), `deck.luau` (directory and context panel), `afterglow.luau` (art and palettes), `ui.luau` (HUD), `core.luau` (engine) and `sections/misc_settings.luau` (preferences).
 
-- No Limits 8.2.1 by Glockyespresso, PC port by MurdaMan. Leonida by AlexZero and goodfeelings, first PC port by Tunczzzz.
+- Original 8.2.1 release by Glockyespresso, PC port by MurdaMan. Leonida by AlexZero and goodfeelings, first PC port by Tunczzzz.
 - [VISE](https://github.com/letilav0/VISE) by letilav0. Clothing data is GPL-3.0-or-later. Kerosene by ACDevkit and contributors is MIT licensed. Original notices are in `licenses/`.
 - [GTA VI Landmarks Data](https://map.gtadb.org) by GTADB.ORG and contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Location data is unchanged.
 - Barlow and other bundled fonts use the SIL Open Font License. See `scripts/lib/leonida/fonts/`.

@@ -1,5 +1,5 @@
 --!nonstrict
--- No Limits (PC) - section "memory": the Memory & FPS Menu (a Main Menu page, V8.2.1).
+-- Nightwave (PC) - section "memory": the Memory & FPS Menu (a Main Menu page, V8.2.1).
 --   * How much script memory the menu uses, and a limit of your own for it. VISE gives its scripts at most
 --     32 MB (vise.ini, max_memory_bytes); a script that runs out is stopped. Under your limit the menu stops
 --     loading what it can do without (car pictures first) and draws its backgrounds with fewer pieces.

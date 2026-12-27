@@ -1,4 +1,4 @@
-Fonts used by No Limits. All of them are under the SIL Open Font License, Version 1.1 (OFL.txt in this folder).
+Fonts used by Nightwave. All of them are under the SIL Open Font License, Version 1.1 (OFL.txt in this folder).
 The files in lib/leonida/glyphs are their outlines, converted for this menu.
 
 BarlowCondensed-Bold.ttf

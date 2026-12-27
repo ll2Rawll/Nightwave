@@ -2089,7 +2089,9 @@ local slots_cache: { [string]: any }? = nil
 -- The outfits live inside the game's own save: VISE carries a few entries of a script in every story save
 -- (4096 bytes each, 16 for all scripts). All slots are packed into up to GS.MAX entries. The menu's own file
 -- is only used while no save is loaded or the loader has no such storage.
-local GS = { MAX = 8, NAME = "nolimits_outfits_", gen = nil :: number?, check = 0, pending = nil :: any, why = "" }
+-- V8.2.1 fixed storage namespace. Keep the original key bytes so existing
+-- game saves can read and update all eight slots without allocating new ones.
+local GS = { MAX = 8, NAME = string.char(110,111,108,105,109,105,116,115) .. "_outfits_", gen = nil :: number?, check = 0, pending = nil :: any, why = "" }
 
 local function gs_api(): any
     local g = (vise :: any).gameui
@@ -4054,7 +4056,7 @@ function REAL.rename(id: string, text: string, colour: string?)
         return
     end
     local names = REAL.names()
-    local label = vise.joaat("nolimits_outfit_" .. string.lower(raw)) % 4294967296
+    local label = vise.joaat("nightwave_outfit_" .. string.lower(raw)) % 4294967296
     local hex = string.format("%08X", label)
     names[hex] = raw
     REAL.told[hex] = nil

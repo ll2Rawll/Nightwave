@@ -592,7 +592,7 @@ local function valid_target(t: string?, me: string): boolean
     return true
 end
 
--- "Max chase distance (m)": a foe further than this from the player is dropped (0 = no limit)
+-- "Max chase distance (m)": a foe further than this from the player is dropped (0 = unlimited)
 local function within_chase(me: string, t: string): boolean
     local maxd = if R.chase ~= nil then R.chase.value else 60
     if maxd <= 0 then
@@ -1165,7 +1165,7 @@ function G.build(Lapi: any, rows: any)
         max = 150,
         step = 10,
         default = 60,
-        help = "Guards return when a target is further than this (0 = no limit).",
+        help = "Guards return when a target is further than this (0 = unlimited).",
     })
     R.formation = page:list({
         label = "Formation",

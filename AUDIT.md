@@ -1,6 +1,6 @@
 # Nightwave 8.2.1 PC · source audit
 
-The baseline was [No Limits commit 0c90f96](https://github.com/tlgbeatbox-ship-it/No-Limits-V8.2.1/tree/0c90f96f3bfe564839e69e96d4a2a03a18b796ee). The repository contained a ZIP with 722 menu scripts. This review covered the full script tree with automated checks and focused manual review on startup, rendering, navigation, input, layout, persistence and packaging.
+The baseline was upstream revision `0c90f96`. The repository contained a ZIP with 722 menu scripts. This review covered the full script tree with automated checks and focused manual review on startup, rendering, navigation, input, layout, persistence and packaging.
 
 ## Findings and fixes
 
@@ -21,7 +21,8 @@ The baseline was [No Limits commit 0c90f96](https://github.com/tlgbeatbox-ship-i
 - The bundled VISE validator for build 1.0.2.1 passed on the baseline and passed in strict mode on Nightwave with **1,748 native names checked, zero errors and zero warnings**. The final machine-readable result is in [validation.json](https://github.com/ll2Rawll/Nightwave/blob/main/validation.json).
 - All **16 sections** initialized in the offline adapter and registered 1,908 rows, including separators and information. The test stepped through all 18 home tiles and resolved each destination. It exercised keyboard and simulated pad input, pinning and removing favorites, session history, wraparound, settings navigation, saving and reloading, malformed preferences, layout reset and legacy look migration.
 - Tested the dashboard bounds at 1280×720, 1920×1080, 2560×1440, 3840×2160 and 3440×1440, each at 80%, 100% and 150% with left, center and right anchors. Rendered the five new palettes, compact mode and the four existing looks.
-- The 15-second demo replays 360 frames from the same Luau code with simulated key presses. The adapter uses the included Barlow font in place of the system font and omits the missing-host banner. The video contains no game footage or audio.
+- The [30-second trailer](https://ll2rawll.github.io/Nightwave/#trailer) features a separate capture of the directory, vehicles, weather, settings, palettes and shortcuts. The illustrated backdrop and original soundtrack are presentation elements.
+- The original 15-second demo replays 360 frames from the same Luau code with simulated key presses. The adapter uses the included Barlow font in place of the system font and omits the missing-host banner. The video contains no game footage or audio.
 
 ## Limits and follow-up
 

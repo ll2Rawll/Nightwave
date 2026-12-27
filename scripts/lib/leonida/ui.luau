@@ -115,7 +115,7 @@ UI.theme = T
 
 -- "Vice Nights" extras (PC, v0.7.1): set by Settings > Theme > GUI for looks with modern = true.
 UI.modern = false
--- "No Limits" (the default look): the same controls on the plain v0.7.1 layout.
+-- Compact layout: the same controls on the plain v0.7.1 layout.
 UI.clean = false
 -- "Christmas": snowy trees with lights in the header, falling snow.
 UI.xmas = false

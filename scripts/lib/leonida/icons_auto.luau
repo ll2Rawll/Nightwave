@@ -95,7 +95,7 @@ local RULES: { { any } } = {
     { "lipstick", "face", "skin", "hair", "makeup" },
     { "note", "radio", "song", "music", "station", "track", "playlist", "audio" },
     { "speaker", "sound", "volume", "mute", "noise", "voice" },
-    { "tv", "tv", "channel", "airplay", "video", "overlay", "player on", "no limits player" },
+    { "tv", "tv", "channel", "airplay", "video", "overlay", "player on", "nightwave player" },
     { "play", "play", "anim", "scenario", "clip", "mission", "replay", "shuffle", "skip", "forward 30", "next", "previous", "stop" },
     { "camera", "camera", "cam", "view", "fov", "first person", "picture", "image", "photo", "zoom", "orbit", "preview" },
     { "eye", "visible", "invisib", "esp", "vision", "show", "see", "look", "transparen", "alpha", "names", "inspector" },

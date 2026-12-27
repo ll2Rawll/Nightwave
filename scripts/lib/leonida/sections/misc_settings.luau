@@ -417,7 +417,7 @@ local GUI_LOOKS: { any } = {
 
 -- The looks of the versions before V8.2.1, in the order their numbers were saved in: a saved pick of one that
 -- is gone becomes Purp Drank.
-local OLD_LOOKS = { "Classic blue (v0.7)", "Serendipity", "Xbox", "Aniketos Moon", "Krank VCA", "Console Trainer V", "AP II Intense / Rock Menu", "2much4u", "Position", "Cube", "Base Menu", "Milky Oreo", "Light blue", "Xmas", "Xmas Dark", "Paradise Classic", "Cherax", "GTAV Style", "No Limits (default)", "Christmas (snow & lights)", "Vice Nights", "Purp Drank", "Hood Mode" }
+local OLD_LOOKS = { "Classic blue (v0.7)", "Serendipity", "Xbox", "Aniketos Moon", "Krank VCA", "Console Trainer V", "AP II Intense / Rock Menu", "2much4u", "Position", "Cube", "Base Menu", "Milky Oreo", "Light blue", "Xmas", "Xmas Dark", "Paradise Classic", "Cherax", "GTAV Style", "Classic (default)", "Christmas (snow & lights)", "Vice Nights", "Purp Drank", "Hood Mode" }
 local function look_named(name: any): number?
     for i, look in ipairs(GUI_LOOKS) do
         if look.name == name or (name == "Christmas (snow & lights)" and look.xmas == true) then
@@ -1493,7 +1493,14 @@ local function custom_load()
     end
     for _, e in ipairs(t) do
         if type(e) == "table" and type(e.u) == "string" and type(e.c) == "number" and #st.custom < 6 then
-            table.insert(st.custom, { uid = e.u, combo = e.c, label = tostring(e.l or e.u) })
+            -- Earlier versions derived the music controls' IDs from their labels.
+            local uid, label = e.u, tostring(e.l or e.u)
+            if uid:match("^radio:.* Player$") then
+                uid, label = "radio:station", "Nightwave Player"
+            elseif uid:match("^radio_player:.* Player on the wheel$") then
+                uid, label = "radio_player:wheel", "Nightwave Player on the wheel"
+            end
+            table.insert(st.custom, { uid = uid, combo = e.c, label = label })
         end
     end
 end
@@ -2446,7 +2453,7 @@ local function build_radio()
     rp:submenu("Options", "radio_options")
     local ps5 = "the AirPlay receiver runs in the PS5 loader helper"
     rp:submenu("AirPlay", "radio_airplay", na(ps5))
-    rp:submenu("Nightwave Player", "radio_player", { id = "No Limits Player", help = "PC: plays .wav / .opus files listed in scripts\\lib\\leonida\\player.luau (no MP3 / FLAC: convert them to .opus)." })
+    rp:submenu("Nightwave Player", "radio_player", { id = "station", help = "PC: plays .wav / .opus files listed in scripts\\lib\\leonida\\player.luau (no MP3 / FLAC: convert them to .opus)." })
 
     local rc = L.page("radio_controls", "Controls", {
         on_open = function()
@@ -2725,7 +2732,7 @@ local function build_radio()
     })
     local files_help = " PC: .wav / .opus files under scripts\\lib\\leonida\\player\\, listed in scripts\\lib\\leonida\\player.luau (return { files = { \"song.opus\" } }). No MP3 / FLAC on PC: convert them to .opus (at most 4 MiB and 3 min each)."
     R.pl_wheel = lp:toggle({
-        id = "No Limits Player on the wheel", label = "Nightwave Player on the wheel",
+        id = "wheel", label = "Nightwave Player on the wheel",
         help = "Puts a \"Nightwave Player\" station on the radio wheel; tune to it to play the list." .. files_help,
         on_enable = function()
             PL.wheel_try = 0

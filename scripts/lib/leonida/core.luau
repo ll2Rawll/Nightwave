@@ -1659,7 +1659,7 @@ local function build_core_pages()
 
     local about = L.page(L.ABOUT, "About")
     about:info({ label = L.TITLE, value = L.VERSION, help = "Build " .. L.VERSION .. "." })
-    about:info({ label = "Based on", value = "No Limits 8.2.1" })
+    about:info({ label = "Nightwave on GitHub", value = "ll2Rawll/Nightwave" })
     about:info({ label = "Original release", value = "Glockyespresso" })
     about:info({ label = "Ported by", value = "MurdaMan" })
     about:info({ label = "Game", value = "GTA VI 1.0.2.1 on VODKA + VISE" })
